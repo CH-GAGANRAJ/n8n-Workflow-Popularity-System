@@ -1,0 +1,676 @@
+{
+  "workflows": [
+    {
+      "workflow": "You NEED to Use n8n RIGHT NOW!! (Free, Local, Private)",
+      "platform": "YouTube",
+      "popularity_metrics": {
+        "views": 1508691,
+        "likes": 67727,
+        "comments": 2052,
+        "like_to_view_ratio": 0.0449,
+        "comment_to_view_ratio": 0.0014
+      },
+      "country": "US",
+      "search_term": "n8n workflow tutorial"
+    },
+    {
+      "workflow": "I Built the Ultimate Team of Agents in n8n  #artificialintelligence #n8n #agentgpt  #techtok #coding",
+      "platform": "YouTube",
+      "popularity_metrics": {
+        "views": 629127,
+        "likes": 25338,
+        "comments": 270,
+        "like_to_view_ratio": 0.0403,
+        "comment_to_view_ratio": 0.0004
+      },
+      "country": "US",
+      "search_term": "n8n database workflow"
+    },
+    {
+      "workflow": "I Built the Ultimate Team of Agents in n8n  #artificialintelligence #n8n #agentgpt  #techtok #coding",
+      "platform": "YouTube",
+      "popularity_metrics": {
+        "views": 629127,
+        "likes": 25338,
+        "comments": 270,
+        "like_to_view_ratio": 0.0403,
+        "comment_to_view_ratio": 0.0004
+      },
+      "country": "US",
+      "search_term": "n8n crm automation"
+    },
+    {
+      "workflow": "I Built the Ultimate Team of Agents in n8n  #artificialintelligence #n8n #agentgpt  #techtok #coding",
+      "platform": "YouTube",
+      "popularity_metrics": {
+        "views": 629127,
+        "likes": 25338,
+        "comments": 270,
+        "like_to_view_ratio": 0.0403,
+        "comment_to_view_ratio": 0.0004
+      },
+      "country": "US",
+      "search_term": "n8n data sync"
+    },
+    {
+      "workflow": "I Built the Ultimate Team of Agents in n8n  #artificialintelligence #n8n #agentgpt  #techtok #coding",
+      "platform": "YouTube",
+      "popularity_metrics": {
+        "views": 629127,
+        "likes": 25338,
+        "comments": 270,
+        "like_to_view_ratio": 0.0403,
+        "comment_to_view_ratio": 0.0004
+      },
+      "country": "US",
+      "search_term": "n8n task automation"
+    },
+    {
+      "workflow": "I Built the Ultimate Team of Agents in n8n  #artificialintelligence #n8n #agentgpt  #techtok #coding",
+      "platform": "YouTube",
+      "popularity_metrics": {
+        "views": 629127,
+        "likes": 25338,
+        "comments": 270,
+        "like_to_view_ratio": 0.0403,
+        "comment_to_view_ratio": 0.0004
+      },
+      "country": "IN",
+      "search_term": "n8n database workflow"
+    },
+    {
+      "workflow": "I Built the Ultimate Team of Agents in n8n  #artificialintelligence #n8n #agentgpt  #techtok #coding",
+      "platform": "YouTube",
+      "popularity_metrics": {
+        "views": 629127,
+        "likes": 25338,
+        "comments": 270,
+        "like_to_view_ratio": 0.0403,
+        "comment_to_view_ratio": 0.0004
+      },
+      "country": "IN",
+      "search_term": "n8n crm automation"
+    },
+    {
+      "workflow": "I Built the Ultimate Team of Agents in n8n  #artificialintelligence #n8n #agentgpt  #techtok #coding",
+      "platform": "YouTube",
+      "popularity_metrics": {
+        "views": 629127,
+        "likes": 25338,
+        "comments": 270,
+        "like_to_view_ratio": 0.0403,
+        "comment_to_view_ratio": 0.0004
+      },
+      "country": "IN",
+      "search_term": "n8n data sync"
+    },
+    {
+      "workflow": "I Built the Ultimate Team of Agents in n8n  #artificialintelligence #n8n #agentgpt  #techtok #coding",
+      "platform": "YouTube",
+      "popularity_metrics": {
+        "views": 629127,
+        "likes": 25338,
+        "comments": 270,
+        "like_to_view_ratio": 0.0403,
+        "comment_to_view_ratio": 0.0004
+      },
+      "country": "IN",
+      "search_term": "n8n task automation"
+    },
+    {
+      "workflow": "Master n8n in 2 Hours: Complete Beginner’s Guide for 2025",
+      "platform": "YouTube",
+      "popularity_metrics": {
+        "views": 447883,
+        "likes": 10865,
+        "comments": 515,
+        "like_to_view_ratio": 0.0243,
+        "comment_to_view_ratio": 0.0011
+      },
+      "country": "US",
+      "search_term": "n8n workflow tutorial"
+    },
+    {
+      "workflow": "Build a Whatsapp AI Agent for appointment handling (n8n Tutorial) #n8n #aiautomation",
+      "platform": "YouTube",
+      "popularity_metrics": {
+        "views": 360935,
+        "likes": 10124,
+        "comments": 184,
+        "like_to_view_ratio": 0.028,
+        "comment_to_view_ratio": 0.0005
+      },
+      "country": "US",
+      "search_term": "n8n automation workflow"
+    },
+    {
+      "workflow": "Build a Whatsapp AI Agent for appointment handling (n8n Tutorial) #n8n #aiautomation",
+      "platform": "YouTube",
+      "popularity_metrics": {
+        "views": 360935,
+        "likes": 10124,
+        "comments": 184,
+        "like_to_view_ratio": 0.028,
+        "comment_to_view_ratio": 0.0005
+      },
+      "country": "US",
+      "search_term": "n8n email automation"
+    },
+    {
+      "workflow": "Build a Whatsapp AI Agent for appointment handling (n8n Tutorial) #n8n #aiautomation",
+      "platform": "YouTube",
+      "popularity_metrics": {
+        "views": 360935,
+        "likes": 10124,
+        "comments": 184,
+        "like_to_view_ratio": 0.028,
+        "comment_to_view_ratio": 0.0005
+      },
+      "country": "US",
+      "search_term": "n8n database workflow"
+    },
+    {
+      "workflow": "Build a Whatsapp AI Agent for appointment handling (n8n Tutorial) #n8n #aiautomation",
+      "platform": "YouTube",
+      "popularity_metrics": {
+        "views": 360935,
+        "likes": 10124,
+        "comments": 184,
+        "like_to_view_ratio": 0.028,
+        "comment_to_view_ratio": 0.0005
+      },
+      "country": "US",
+      "search_term": "n8n notification workflow"
+    },
+    {
+      "workflow": "Build a Whatsapp AI Agent for appointment handling (n8n Tutorial) #n8n #aiautomation",
+      "platform": "YouTube",
+      "popularity_metrics": {
+        "views": 360935,
+        "likes": 10124,
+        "comments": 184,
+        "like_to_view_ratio": 0.028,
+        "comment_to_view_ratio": 0.0005
+      },
+      "country": "US",
+      "search_term": "n8n task automation"
+    },
+    {
+      "workflow": "Build a Whatsapp AI Agent for appointment handling (n8n Tutorial) #n8n #aiautomation",
+      "platform": "YouTube",
+      "popularity_metrics": {
+        "views": 360935,
+        "likes": 10124,
+        "comments": 184,
+        "like_to_view_ratio": 0.028,
+        "comment_to_view_ratio": 0.0005
+      },
+      "country": "IN",
+      "search_term": "n8n automation workflow"
+    },
+    {
+      "workflow": "Build a Whatsapp AI Agent for appointment handling (n8n Tutorial) #n8n #aiautomation",
+      "platform": "YouTube",
+      "popularity_metrics": {
+        "views": 360935,
+        "likes": 10124,
+        "comments": 184,
+        "like_to_view_ratio": 0.028,
+        "comment_to_view_ratio": 0.0005
+      },
+      "country": "IN",
+      "search_term": "n8n email automation"
+    },
+    {
+      "workflow": "Build a Whatsapp AI Agent for appointment handling (n8n Tutorial) #n8n #aiautomation",
+      "platform": "YouTube",
+      "popularity_metrics": {
+        "views": 360935,
+        "likes": 10124,
+        "comments": 184,
+        "like_to_view_ratio": 0.028,
+        "comment_to_view_ratio": 0.0005
+      },
+      "country": "IN",
+      "search_term": "n8n database workflow"
+    },
+    {
+      "workflow": "Build a Whatsapp AI Agent for appointment handling (n8n Tutorial) #n8n #aiautomation",
+      "platform": "YouTube",
+      "popularity_metrics": {
+        "views": 360935,
+        "likes": 10124,
+        "comments": 184,
+        "like_to_view_ratio": 0.028,
+        "comment_to_view_ratio": 0.0005
+      },
+      "country": "IN",
+      "search_term": "n8n api integration"
+    },
+    {
+      "workflow": "Build a Whatsapp AI Agent for appointment handling (n8n Tutorial) #n8n #aiautomation",
+      "platform": "YouTube",
+      "popularity_metrics": {
+        "views": 360935,
+        "likes": 10124,
+        "comments": 184,
+        "like_to_view_ratio": 0.028,
+        "comment_to_view_ratio": 0.0005
+      },
+      "country": "IN",
+      "search_term": "n8n crm automation"
+    },
+    {
+      "workflow": "Build a Whatsapp AI Agent for appointment handling (n8n Tutorial) #n8n #aiautomation",
+      "platform": "YouTube",
+      "popularity_metrics": {
+        "views": 360935,
+        "likes": 10124,
+        "comments": 184,
+        "like_to_view_ratio": 0.028,
+        "comment_to_view_ratio": 0.0005
+      },
+      "country": "IN",
+      "search_term": "n8n file processing"
+    },
+    {
+      "workflow": "Build a Whatsapp AI Agent for appointment handling (n8n Tutorial) #n8n #aiautomation",
+      "platform": "YouTube",
+      "popularity_metrics": {
+        "views": 360935,
+        "likes": 10124,
+        "comments": 184,
+        "like_to_view_ratio": 0.028,
+        "comment_to_view_ratio": 0.0005
+      },
+      "country": "IN",
+      "search_term": "n8n notification workflow"
+    },
+    {
+      "workflow": "Build a Whatsapp AI Agent for appointment handling (n8n Tutorial) #n8n #aiautomation",
+      "platform": "YouTube",
+      "popularity_metrics": {
+        "views": 360935,
+        "likes": 10124,
+        "comments": 184,
+        "like_to_view_ratio": 0.028,
+        "comment_to_view_ratio": 0.0005
+      },
+      "country": "IN",
+      "search_term": "n8n task automation"
+    },
+    {
+      "workflow": "Build a Whatsapp AI Agent for appointment handling (n8n Tutorial) #n8n #aiautomation",
+      "platform": "YouTube",
+      "popularity_metrics": {
+        "views": 360935,
+        "likes": 10124,
+        "comments": 184,
+        "like_to_view_ratio": 0.028,
+        "comment_to_view_ratio": 0.0005
+      },
+      "country": "IN",
+      "search_term": "n8n workflow tutorial"
+    },
+    {
+      "workflow": "Build a Whatsapp AI Agent for appointment handling (n8n Tutorial) #n8n #aiautomation",
+      "platform": "YouTube",
+      "popularity_metrics": {
+        "views": 360935,
+        "likes": 10124,
+        "comments": 184,
+        "like_to_view_ratio": 0.028,
+        "comment_to_view_ratio": 0.0005
+      },
+      "country": "IN",
+      "search_term": "n8n integration examples"
+    },
+    {
+      "workflow": "n8n Quick Start Tutorial: Build Your First Workflow [2025]",
+      "platform": "YouTube",
+      "popularity_metrics": {
+        "views": 298960,
+        "likes": 4147,
+        "comments": 124,
+        "like_to_view_ratio": 0.0139,
+        "comment_to_view_ratio": 0.0004
+      },
+      "country": "IN",
+      "search_term": "n8n automation workflow"
+    },
+    {
+      "workflow": "n8n Quick Start Tutorial: Build Your First Workflow [2025]",
+      "platform": "YouTube",
+      "popularity_metrics": {
+        "views": 298960,
+        "likes": 4147,
+        "comments": 124,
+        "like_to_view_ratio": 0.0139,
+        "comment_to_view_ratio": 0.0004
+      },
+      "country": "IN",
+      "search_term": "n8n notification workflow"
+    },
+    {
+      "workflow": "n8n Quick Start Tutorial: Build Your First Workflow [2025]",
+      "platform": "YouTube",
+      "popularity_metrics": {
+        "views": 298960,
+        "likes": 4147,
+        "comments": 124,
+        "like_to_view_ratio": 0.0139,
+        "comment_to_view_ratio": 0.0004
+      },
+      "country": "IN",
+      "search_term": "n8n workflow tutorial"
+    },
+    {
+      "workflow": "n8n Quick Start Tutorial: Build Your First Workflow [2025]",
+      "platform": "YouTube",
+      "popularity_metrics": {
+        "views": 298960,
+        "likes": 4147,
+        "comments": 124,
+        "like_to_view_ratio": 0.0139,
+        "comment_to_view_ratio": 0.0004
+      },
+      "country": "IN",
+      "search_term": "n8n integration examples"
+    },
+    {
+      "workflow": "n8n Quick Start Tutorial: Build Your First Workflow [2025]",
+      "platform": "YouTube",
+      "popularity_metrics": {
+        "views": 298949,
+        "likes": 4147,
+        "comments": 124,
+        "like_to_view_ratio": 0.0139,
+        "comment_to_view_ratio": 0.0004
+      },
+      "country": "US",
+      "search_term": "n8n automation workflow"
+    },
+    {
+      "workflow": "Oracle Database node",
+      "platform": "Forum",
+      "popularity_metrics": {
+        "views": 9350,
+        "replies": 26,
+        "likes": 14,
+        "engagement_score": 159.5,
+        "reply_to_view_ratio": 0.0028,
+        "like_to_view_ratio": 0.0015
+      },
+      "country": "US",
+      "topic_id": 2481
+    },
+    {
+      "workflow": "Request for feedback: Workflow evaluation beta",
+      "platform": "Forum",
+      "popularity_metrics": {
+        "views": 1333,
+        "replies": 18,
+        "likes": 51,
+        "engagement_score": 100.33,
+        "reply_to_view_ratio": 0.0135,
+        "like_to_view_ratio": 0.0383
+      },
+      "country": "US",
+      "topic_id": 122448
+    },
+    {
+      "workflow": "[SWITCH PROBLEM]: No fields - node executed, but no items were sent on this branch",
+      "platform": "Forum",
+      "popularity_metrics": {
+        "views": 2180,
+        "replies": 9,
+        "likes": 10,
+        "engagement_score": 49.8,
+        "reply_to_view_ratio": 0.0041,
+        "like_to_view_ratio": 0.0046
+      },
+      "country": "US",
+      "topic_id": 134137
+    },
+    {
+      "workflow": "New Node Creation Tool",
+      "platform": "Forum",
+      "popularity_metrics": {
+        "views": 840,
+        "replies": 1,
+        "likes": 36,
+        "engagement_score": 46.4,
+        "reply_to_view_ratio": 0.0012,
+        "like_to_view_ratio": 0.0429
+      },
+      "country": "US",
+      "topic_id": 180884
+    },
+    {
+      "workflow": "\"Upload File\" Google Drive node with Service Account not working",
+      "platform": "Forum",
+      "popularity_metrics": {
+        "views": 545,
+        "replies": 7,
+        "likes": 15,
+        "engagement_score": 34.45,
+        "reply_to_view_ratio": 0.0128,
+        "like_to_view_ratio": 0.0275
+      },
+      "country": "US",
+      "topic_id": 147750
+    },
+    {
+      "workflow": "Code node \"Unknown Error\" for no obvious reason",
+      "platform": "Forum",
+      "popularity_metrics": {
+        "views": 14,
+        "replies": 14,
+        "likes": 1,
+        "engagement_score": 29.14,
+        "reply_to_view_ratio": 1.0,
+        "like_to_view_ratio": 0.0714
+      },
+      "country": "US",
+      "topic_id": 182045
+    },
+    {
+      "workflow": "Webhook information format into n8n. date and time",
+      "platform": "Forum",
+      "popularity_metrics": {
+        "views": 16,
+        "replies": 12,
+        "likes": 3,
+        "engagement_score": 27.16,
+        "reply_to_view_ratio": 0.75,
+        "like_to_view_ratio": 0.1875
+      },
+      "country": "US",
+      "topic_id": 182065
+    },
+    {
+      "workflow": "N8n + Grafana Full Node.js Metrics Dashboard (JSON Example Included!)",
+      "platform": "Forum",
+      "popularity_metrics": {
+        "views": 1292,
+        "replies": 1,
+        "likes": 7,
+        "engagement_score": 21.92,
+        "reply_to_view_ratio": 0.0008,
+        "like_to_view_ratio": 0.0054
+      },
+      "country": "US",
+      "topic_id": 115366
+    },
+    {
+      "workflow": "[HELP NEEDED] Webhooks Randomly Stop - Require Workflow Toggle to Resume (Not Sustainable)",
+      "platform": "Forum",
+      "popularity_metrics": {
+        "views": 138,
+        "replies": 5,
+        "likes": 1,
+        "engagement_score": 12.38,
+        "reply_to_view_ratio": 0.0362,
+        "like_to_view_ratio": 0.0072
+      },
+      "country": "US",
+      "topic_id": 119667
+    },
+    {
+      "workflow": "My API key from Open AI fails to connect on my Open AI Chat Model",
+      "platform": "Forum",
+      "popularity_metrics": {
+        "views": 20,
+        "replies": 5,
+        "likes": 2,
+        "engagement_score": 12.2,
+        "reply_to_view_ratio": 0.25,
+        "like_to_view_ratio": 0.1
+      },
+      "country": "US",
+      "topic_id": 182206
+    },
+    {
+      "workflow": "Workflows executions monthly limit",
+      "platform": "Forum",
+      "popularity_metrics": {
+        "views": 135,
+        "replies": 4,
+        "likes": 0,
+        "engagement_score": 9.35,
+        "reply_to_view_ratio": 0.0296,
+        "like_to_view_ratio": 0.0
+      },
+      "country": "US",
+      "topic_id": 137459
+    },
+    {
+      "workflow": "Unpin all nodes",
+      "platform": "Forum",
+      "popularity_metrics": {
+        "views": 690,
+        "replies": 1,
+        "likes": 0,
+        "engagement_score": 8.9,
+        "reply_to_view_ratio": 0.0014,
+        "like_to_view_ratio": 0.0
+      },
+      "country": "US",
+      "topic_id": 25898
+    },
+    {
+      "workflow": "Google Drive - Upload File Node cannot work with Service Account authentication",
+      "platform": "Forum",
+      "popularity_metrics": {
+        "views": 70,
+        "replies": 4,
+        "likes": 0,
+        "engagement_score": 8.7,
+        "reply_to_view_ratio": 0.0571,
+        "like_to_view_ratio": 0.0
+      },
+      "country": "US",
+      "topic_id": 163175
+    },
+    {
+      "workflow": "N8n self-hosted community version Login Automation",
+      "platform": "Forum",
+      "popularity_metrics": {
+        "views": 33,
+        "replies": 2,
+        "likes": 4,
+        "engagement_score": 8.33,
+        "reply_to_view_ratio": 0.0606,
+        "like_to_view_ratio": 0.1212
+      },
+      "country": "US",
+      "topic_id": 181834
+    },
+    {
+      "workflow": "How to Dynamically Load Credentials in a Code Node? ($getCredentials is not defined)",
+      "platform": "Forum",
+      "popularity_metrics": {
+        "views": 29,
+        "replies": 4,
+        "likes": 0,
+        "engagement_score": 8.29,
+        "reply_to_view_ratio": 0.1379,
+        "like_to_view_ratio": 0.0
+      },
+      "country": "US",
+      "topic_id": 181636
+    },
+    {
+      "workflow": "Using a Single Slack App for Multiple Channel Triggers in n8n",
+      "platform": "Forum",
+      "popularity_metrics": {
+        "views": 216,
+        "replies": 2,
+        "likes": 2,
+        "engagement_score": 8.16,
+        "reply_to_view_ratio": 0.0093,
+        "like_to_view_ratio": 0.0093
+      },
+      "country": "US",
+      "topic_id": 140926
+    },
+    {
+      "workflow": "Filter executions by Running Time",
+      "platform": "Forum",
+      "popularity_metrics": {
+        "views": 416,
+        "replies": 1,
+        "likes": 2,
+        "engagement_score": 8.16,
+        "reply_to_view_ratio": 0.0024,
+        "like_to_view_ratio": 0.0048
+      },
+      "country": "US",
+      "topic_id": 19937
+    },
+    {
+      "workflow": "Workflows are 5 days out of date",
+      "platform": "Forum",
+      "popularity_metrics": {
+        "views": 15,
+        "replies": 4,
+        "likes": 0,
+        "engagement_score": 8.15,
+        "reply_to_view_ratio": 0.2667,
+        "like_to_view_ratio": 0.0
+      },
+      "country": "US",
+      "topic_id": 182274
+    },
+    {
+      "workflow": "Course level one: discord webhook url not working",
+      "platform": "Forum",
+      "popularity_metrics": {
+        "views": 87,
+        "replies": 2,
+        "likes": 3,
+        "engagement_score": 7.87,
+        "reply_to_view_ratio": 0.023,
+        "like_to_view_ratio": 0.0345
+      },
+      "country": "US",
+      "topic_id": 126850
+    },
+    {
+      "workflow": "Overview: Time Saved for subworkflows",
+      "platform": "Forum",
+      "popularity_metrics": {
+        "views": 30,
+        "replies": 2,
+        "likes": 3,
+        "engagement_score": 7.3,
+        "reply_to_view_ratio": 0.0667,
+        "like_to_view_ratio": 0.1
+      },
+      "country": "US",
+      "topic_id": 132687
+    }
+  ],
+  "last_updated": "2025-09-05T20:51:58.394044",
+  "total_count": 50
+}
